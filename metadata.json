@@ -1,0 +1,6 @@
+{
+  "name": "ATS Match & CV Optimizer",
+  "description": "SaaS AI d'optimisation de CV et calcul de score ATS multilingue (Français, Arabe, Anglais) avec génération de CV optimisé, export PDF/Word et gestion de crédits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
